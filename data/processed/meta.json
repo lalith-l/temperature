@@ -1,0 +1,21 @@
+{
+  "n_engines": 50,
+  "n_train": 40,
+  "n_test": 10,
+  "train_samples": 5262,
+  "test_samples": 1537,
+  "failure_modes": [
+    "bearing_wear",
+    "thermal_runaway",
+    "cavitation",
+    "oil_starvation"
+  ],
+  "sensors": [
+    "vibration",
+    "temperature",
+    "rpm",
+    "oil_pressure"
+  ],
+  "rul_cap": 125,
+  "failure_window": 30
+}

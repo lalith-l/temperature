@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: predictive-maintenance
+Version: 1.0.0
+Summary: Predictive Maintenance Engine for Industrial Machinery
+Requires-Python: >=3.9
